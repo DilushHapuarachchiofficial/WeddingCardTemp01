@@ -1,0 +1,255 @@
+/* ==========================================================================
+   Global Reset & Luxury Editorial Foundation
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--color-midnight);
+  color: var(--color-ivory);
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+}
+
+body {
+  font-family: var(--font-serif);
+  background-color: var(--color-midnight);
+  color: var(--color-ivory);
+  line-height: 1.65;
+  overflow-x: clip;
+  min-height: 100svh;
+}
+
+body.locked {
+  overflow: hidden;
+  height: 100svh;
+}
+
+::selection {
+  background: rgba(212, 180, 117, 0.35);
+  color: var(--color-ivory);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  background: none;
+  border: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+:focus-visible {
+  outline: 1px solid var(--color-gold-light);
+  outline-offset: 4px;
+}
+
+/* Subtle cinematic film grain texture */
+.film-grain {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  opacity: 0.032;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.88' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+  mix-blend-mode: overlay;
+}
+
+/* Utility typography */
+.eyebrow {
+  font-family: var(--font-sans);
+  font-size: 0.68rem;
+  font-weight: 400;
+  letter-spacing: 0.36em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+}
+
+.section-heading {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 5vw, 3.6rem);
+  font-weight: 400;
+  letter-spacing: 0.14em;
+  line-height: 1.15;
+  color: var(--color-ivory);
+  text-transform: uppercase;
+}
+
+.section-script {
+  font-family: var(--font-script);
+  font-size: clamp(2rem, 4.5vw, 3.1rem);
+  font-weight: 400;
+  color: var(--color-gold-light);
+  line-height: 1.1;
+}
+
+.editorial-lead {
+  font-family: var(--font-serif);
+  font-size: clamp(1.08rem, 2vw, 1.28rem);
+  font-weight: 300;
+  color: var(--color-cream);
+  opacity: 0.9;
+  max-width: 620px;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--max-width-editorial);
+  margin: 0 auto;
+  padding-inline: var(--section-px);
+  position: relative;
+  z-index: 2;
+}
+
+.container-narrow {
+  max-width: var(--max-width-narrow);
+}
+
+/* Hairline gold button */
+.luxury-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  padding: 0.95rem 2.2rem;
+  font-family: var(--font-sans);
+  font-size: 0.68rem;
+  font-weight: 400;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--color-ivory);
+  border: 1px solid rgba(212, 180, 117, 0.55);
+  background: linear-gradient(135deg, rgba(212, 180, 117, 0.12), rgba(18, 16, 14, 0.55));
+  transition:
+    border-color 0.45s var(--ease-luxury),
+    background 0.45s var(--ease-luxury),
+    transform 0.45s var(--ease-luxury),
+    box-shadow 0.45s var(--ease-luxury);
+  overflow: hidden;
+}
+
+.luxury-btn::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    115deg,
+    transparent 20%,
+    rgba(235, 213, 167, 0.22) 50%,
+    transparent 80%
+  );
+  transform: translateX(-120%);
+  transition: transform 0.8s var(--ease-silk);
+}
+
+.luxury-btn:hover {
+  border-color: var(--color-gold-light);
+  box-shadow: 0 12px 32px rgba(212, 180, 117, 0.16);
+  transform: translateY(-2px);
+}
+
+.luxury-btn:hover::before {
+  transform: translateX(120%);
+}
+
+.luxury-btn:active {
+  transform: translateY(0);
+}
+
+.luxury-btn-solid {
+  background: linear-gradient(135deg, #d8ba7c, #b3914f);
+  color: #0d0b08;
+  border-color: #ebd5a7;
+  font-weight: 500;
+}
+
+.luxury-btn-solid:hover {
+  background: linear-gradient(135deg, #e7cfa0, #c8a45f);
+  color: #090807;
+  box-shadow: 0 12px 36px rgba(212, 180, 117, 0.28);
+}
+
+.gold-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  width: 100%;
+  max-width: 280px;
+  margin: 1.4rem auto;
+}
+
+.gold-divider::before,
+.gold-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(212, 180, 117, 0.65), transparent);
+}
+
+.gold-divider-diamond {
+  width: 6px;
+  height: 6px;
+  transform: rotate(45deg);
+  border: 1px solid var(--color-gold);
+  background: rgba(212, 180, 117, 0.25);
+  flex-shrink: 0;
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-midnight);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(212, 180, 117, 0.3);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 180, 117, 0.55);
+}
+
+/* Reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

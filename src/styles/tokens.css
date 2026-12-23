@@ -1,0 +1,48 @@
+/* ==========================================================================
+   Design Tokens — Luxury Cinematic Digital Wedding Invitation
+   ========================================================================== */
+
+:root {
+  /* Core Luxury Palette */
+  --color-midnight: #090807;
+  --color-charcoal: #12100e;
+  --color-charcoal-elevated: #191613;
+  --color-charcoal-soft: #221e1a;
+
+  --color-gold: #d4b475;
+  --color-gold-light: #ebd5a7;
+  --color-gold-deep: #9c7d41;
+  --color-gold-muted: rgba(212, 180, 117, 0.28);
+  --color-gold-hairline: rgba(212, 180, 117, 0.2);
+
+  --color-ivory: #f5efe4;
+  --color-cream: #eae0cf;
+  --color-beige: #c7b69b;
+  --color-muted: #9b8e7b;
+
+  /* Typography */
+  --font-display: 'Cinzel', 'Cormorant Garamond', Georgia, serif;
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-script: 'Pinyon Script', cursive;
+  --font-sans: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Layout & Spacing */
+  --section-py: clamp(5rem, 10vw, 8.5rem);
+  --section-px: clamp(1.25rem, 5vw, 4rem);
+  --max-width-editorial: 1200px;
+  --max-width-narrow: 860px;
+
+  /* Transitions & Elevation */
+  --ease-luxury: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-silk: cubic-bezier(0.16, 1, 0.3, 1);
+  --shadow-gold-soft: 0 20px 60px rgba(0, 0, 0, 0.65), 0 0 40px rgba(212, 180, 117, 0.08);
+  --shadow-card: 0 30px 90px rgba(0, 0, 0, 0.72);
+
+  /* Layers */
+  --z-base: 1;
+  --z-content: 10;
+  --z-nav: 40;
+  --z-audio: 50;
+  --z-envelope: 80;
+  --z-lightbox: 100;
+}
